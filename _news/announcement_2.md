@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I co-organised the workshop [Certification of Quantum Many-body Physics](https://www.lorentzcenter.nl/certification-of-quantum-many-body-physics.html) at the Lorentz centre in Leiden.
+Štěpán and I co-organised the workshop [Certification of Quantum Many-body Physics](https://www.lorentzcenter.nl/certification-of-quantum-many-body-physics.html) at the Lorentz centre in Leiden.

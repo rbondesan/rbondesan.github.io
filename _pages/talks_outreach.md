@@ -3,7 +3,7 @@ layout: page
 permalink: /media/
 title: media
 description: Talks and Outreach
-nav: true
+nav: false
 nav_order: 6
 ---
 

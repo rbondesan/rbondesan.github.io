@@ -7,9 +7,9 @@ nav: true
 nav_order: 4
 ---
 
-See the [GitHub repos of the Quantum AI Lab at ICL](https://github.com/Quantum-AI-Lab-ICL) for the codes developed by my team
+See the [GitHub repos of the Quantum AI Lab at ICL](https://github.com/Quantum-AI-Lab-ICL) for some of the codes developed by my team
 
-## GitHub users
+<!-- ## GitHub users
 
 {% if site.data.repositories.github_users %}
 
@@ -46,4 +46,4 @@ See the [GitHub repos of the Quantum AI Lab at ICL](https://github.com/Quantum-A
     {% include repository/repo.liquid repository=repo %}
   {% endfor %}
 </div>
-{% endif %}
+{% endif %} -->

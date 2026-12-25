@@ -3,7 +3,7 @@ layout: page
 title: projects
 permalink: /projects/
 description: Current and past thesis and research projects
-nav: true
+nav: false # whether it's shown in the navigation bar
 nav_order: 3
 display_categories: [thesis, research]
 horizontal: false
