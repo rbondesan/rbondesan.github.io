@@ -9,7 +9,7 @@ related_publications: false
 ---
 
 - Andrew Elkadi: Quantum Approximate Optimisation for
-Boolean Satisfiability (Best thesis award)
+  Boolean Satisfiability (Best thesis award)
 - Jian Zhao: Quantum Belief Propagation
 - Aaraf Hossain: Reinforcement Learning for Cluster Monte Carlo
 - Manjusri Khandelwal: Neural Wavefunctions for Random Quantum Systems

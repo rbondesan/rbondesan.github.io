@@ -1,6 +1,6 @@
 ---
 layout: page
-title: PhD 
+title: PhD
 description: PhD projects
 img: assets/img/7.jpg
 importance: 3

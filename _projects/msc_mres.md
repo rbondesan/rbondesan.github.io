@@ -10,5 +10,5 @@ giscus_comments: false
 
 - Max Al-Hasso: [The Quantum Approximate Optimization Algorithm for the Shortest Vector Problem](/assets/pdf/max_al_hasso.pdf)
 - Nicole Farah: Deep Reinforcement Learning using Graph Neural Networks for Quantum Compilation
-- Sunny Wong: 
-- George Hilton: 
+- Sunny Wong:
+- George Hilton:

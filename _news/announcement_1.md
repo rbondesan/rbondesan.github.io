@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2024-07-30 00:00:00-0000
+date: 2026-12-13 00:00:00-0000
 inline: true
 related_posts: false
 ---
 
-My research has been covered in the [QuEST research insights](https://blogs.imperial.ac.uk/imperialquest/)
+I gave a tutorial on Quantum Gibbs Sampling at IEEE QAI conference in Nottingham. ([link to lectures](https://github.com/rbondesan/IEEE-QAI-tutorial-quantum-Gibbs-sampling))

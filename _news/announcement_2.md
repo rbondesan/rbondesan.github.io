@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2024-09-09 00:00:00-0400
+date: 2026-12-04 00:00:00-0400
 inline: true
 related_posts: false
 ---
 
-Štěpán and I will be presenting our work on learning long-range and equivariant quantum systems at [TQC 2024](https://tqc-conference.org/)
+I co-organised the workshop [Certification of Quantum Many-body Physics](https://www.lorentzcenter.nl/certification-of-quantum-many-body-physics.html) at the Lorentz centre in Leiden.

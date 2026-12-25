@@ -28,8 +28,17 @@ profiles:
       <p>London, United Kingdom</p>
   - align: left
     # image: prof_pic.jpg
-    content: about_richard.md
+    content: about_viktor.md
   - align: left
     # image: prof_pic.jpg
-    content: about_viktor.md
+    content: about_conor.md
+  - align: left
+    # image: prof_pic.jpg
+    content: about_karl.md
+  - align: left
+    # image: prof_pic.jpg
+    content: about_dom.md
+  - section: Past members
+    align: left
+    content: about_richard.md
 ---
